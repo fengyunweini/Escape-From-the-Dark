@@ -1,0 +1,3 @@
+V1.1 添加了可自定义的配置文件
+V1.2 将self.clear方法修改为aa.start_render方法
+将ESC改为暂停菜单，新增R键快捷重开游戏
